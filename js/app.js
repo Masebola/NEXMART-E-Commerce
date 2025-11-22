@@ -7,8 +7,7 @@ const cart = JSON.parse(localStorage.getItem("nexaCart")) || []
 const cartCount = document.querySelector(".cart-count")
 
 // Declare products variable
-// The 'products' variable is now loaded globally from data/products.js
-const products = [] // Ensure products variable is declared
+const products = [] // Placeholder for products, should be loaded from data/products.js
 
 // Initialize
 document.addEventListener("DOMContentLoaded", () => {
