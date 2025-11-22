@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaMart | The Future of Shopping</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-cube"></i> NEXAMART
+                </a>
+                
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="#">Categories</a>
+                    <a href="#">Deals</a>
+                </div>
+
+                <div class="nav-icons">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <a href="#"><i class="fas fa-user"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Shop the Future.<br>Delivered Today.</h1>
+            <p>Experience the next generation of e-commerce with NexaMart. Curated tech, fashion, and lifestyle products for the modern era.</p>
+            <a href="shop.html" class="btn btn-primary">Explore Collection</a>
+            <a href="#trending" class="btn">View Trending</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Browse Categories</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <i class="fas fa-microchip category-icon"></i>
+                    <h3>Future Tech</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-tshirt category-icon"></i>
+                    <h3>Cyber Fashion</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-gamepad category-icon"></i>
+                    <h3>Gaming Gear</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-home category-icon"></i>
+                    <h3>Smart Home</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="products" id="trending">
+        <div class="container">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="product-grid">
+                <!-- Products will be injected here by JS -->
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="shop.html" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>NexaMart</h4>
+                    <p style="color: var(--text-muted);">The world's premier futuristic marketplace. Quality, speed, and innovation.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Tech</a></li>
+                        <li><a href="#">Fashion</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay Updated</h4>
+                    <div style="display: flex; gap: 10px; margin-top: 15px;">
+                        <input type="email" placeholder="Enter email" style="background: rgba(255,255,255,0.1); border: 1px solid var(--glass-border); padding: 10px; color: white; border-radius: 5px; width: 100%;">
+                        <button style="background: var(--neon-cyan); border: none; padding: 0 15px; border-radius: 5px; cursor: pointer;"><i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 NexaMart. All rights reserved. Designed for the Future.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data/products.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
